@@ -1,5 +1,5 @@
-const API_URL = "http://127.0.0.1:8000/predict";
-const TIMEOUT_MS = 15000;
+const API_URL = "https://mental-health-score-6one.onrender.com/predict";
+const TIMEOUT_MS = 60000;
 
 const NUMBER_FIELDS = [
   "age", "avg_daily_usage_hours", "daily_unlocks",
